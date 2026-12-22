@@ -1,0 +1,142 @@
+/* main colors */
+
+
+:root{
+    --bg-purple:#8E51FF;
+}
+
+
+.bg-purple{
+    background-color: var(--bg-purple);
+}
+
+.bg-light-purple{
+    background-color: #A684FF;
+}
+
+.bg-dark-purple{
+    background-color: #7F22FE;
+}
+
+
+/* --------------------------------------------------------- */
+/* nav */
+
+.bg-very-light-grey{
+background-color: #F5F3FF;
+}
+
+
+
+/* --------------------------------------------------------- */
+/* hero */
+.bg-light-red{
+    background-color: #FFE2E2;
+}
+/* --------------------------------------------------------- */
+/* reviews */
+
+.bg-yellow{
+    background-color: #F0B100;
+}
+
+
+
+/* --------------------------------------------------------- */
+
+/* other products */
+
+.bg-aqua{
+    background-color: #00BBA7;
+}
+
+.bg-green{
+    background-color: #00C950;
+}
+
+.bg-light-aqua{
+    background-color: #00B8DB;
+}
+
+
+.bg-orange{
+    background-color: #FF6900;
+}
+
+
+/* --------------------------------------------------------- */
+
+
+/* footer */
+.bg-darker-navy{
+    background-color: #101828;
+}
+
+
+
+
+.bg-dark-navy{
+    background-color: oklch(27.8% .033 256.848);
+}
+
+
+
+
+
+
+/* ------------------------------------------------------------------------------------ */
+/*-------------------------------- font colors------------------------------------------- */
+
+
+:root{
+    --text-purple:#8E51FF;
+}
+
+.text-dark-gray{
+    color: #333333;
+}
+
+
+.text-red{
+    color: #E7000B;
+}
+
+
+.text-purple{
+    color: var(--text-purple);
+}
+
+
+.text-dark-purple{
+    color: #6B4EA0;
+}
+
+
+.text-aqua{
+    color: #0092B8;
+}
+
+
+.text-green{
+    color: #009966;
+}
+
+
+
+.text-orange{
+    color: #F54900;
+}
+
+
+.text-gray{
+    color: #777777;
+}
+
+
+.text-black{
+    color: black;
+}
+
+
+
+

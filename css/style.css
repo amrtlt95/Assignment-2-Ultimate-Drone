@@ -1,0 +1,41 @@
+/* globals */
+
+
+*{
+    box-sizing: border-box;
+}
+
+
+
+
+body{
+
+    font-family: sans-serif;
+}
+
+
+img{
+    display: block;
+    width: 100%;
+}
+
+a{
+    text-decoration: none;
+}
+
+
+
+/* ----------------------------- */
+/* nav */
+.nav-links li a:hover{
+
+    color: var(--text-purple);
+    &::after{
+        content: "";
+        background-color: var(--bg-purple);
+        height: 1px;
+        position: absolute;
+        bottom:0;
+        inset-inline:0;
+    }
+}

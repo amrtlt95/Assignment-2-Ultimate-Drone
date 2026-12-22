@@ -1,0 +1,154 @@
+/*---------------------------display---------------------------*/
+.display-block {
+    display: block;
+}
+
+.display-block {
+    display: inline-block;
+}
+
+/* -------------flex-----------*/
+.display-flex {
+    display: flex;
+}
+
+.justify-content-center {
+    justify-content: center;
+}
+
+
+.justify-content-space-between {
+    justify-content: space-between;
+}
+
+.justify-content-flex-start {
+    justify-content: flex-start;
+}
+
+
+
+.justify-content-flex-end {
+    justify-content: flex-end;
+}
+
+.align-items-center {
+    align-items: center;
+}
+
+.align-items-flex-start {
+    align-items: flex-start;
+}
+
+.align-items-flex-end {
+    align-items: flex-end;
+}
+
+
+.column-gap-8px{
+    column-gap: 8px;
+}
+
+
+.column-gap-32px{
+    column-gap: 32px;
+}
+
+
+/*-------------------------------------------------------------------------------*/
+/* -------------position-----------*/
+
+.position-fixed {
+    position: fixed;
+}
+
+.position-relative {
+    position: relative;
+}
+
+
+
+
+.position-absolute {
+    position: absolute;
+}
+
+
+
+
+
+
+.top-40px{
+    top:10px
+}
+
+.left-40px{
+    left: 10px;
+}
+
+
+.bottom-80px{
+    bottom: 80px;
+}
+
+/*-------------------------------------------------------------------------------*/
+/* width */
+.width-40px{
+    width: 40px;
+}
+
+/*-------------------------------------------------------------------------------*/
+/* padding */
+.padding-5px{
+    padding: 5px;
+}
+
+
+.padding-10px{
+    padding: 10px;
+}
+
+
+.padding-inline-24px{
+    padding-inline: 24px;
+}
+
+
+.padding-block-start-176px{
+    padding-block-start: 176px;
+}
+
+
+
+.padding-block-end-96px{
+    padding-block-end: 96px;
+}
+
+
+
+
+
+
+.padding-block-16px{
+    padding-block: 16px;
+}
+
+
+
+/*-------------------------------------------------------------------------------*/
+/* border-radius */
+
+.border-radius-10px{
+    border-radius: 10px;
+}
+
+/* -------------container-----------*/
+.container{
+    width: 80%;
+    margin: auto;
+}
+
+
+/* ------------------------------------------- */
+.list-style-none{
+    list-style: none;
+}
