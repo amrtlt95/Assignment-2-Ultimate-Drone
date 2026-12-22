@@ -2,17 +2,31 @@
 
 
 :root{
-    --bg-purple:#8E51FF;
+    --purple:#8E51FF;
+    --lighter-purple: #F7F5FF;
+    --grey: #777777;
+    --light-purple:#A684FF;
+    --betengany: #6B4EA0;
+    --light-aqua:#CEFAFE;
+    
 }
 
-
+.bg-white{
+    background-color: white;
+}
 .bg-purple{
-    background-color: var(--bg-purple);
+    background-color: var(--purple);
 }
+
+.bg-lighter-purple{
+    background-color: var(--lighter-purple);
+}
+
 
 .bg-light-purple{
-    background-color: #A684FF;
+    background-color: var(--light-purple);
 }
+
 
 .bg-dark-purple{
     background-color: #7F22FE;
@@ -40,6 +54,11 @@ background-color: #F5F3FF;
     background-color: #F0B100;
 }
 
+.bg-light-yellow{
+    background-color: #FFEDD4
+;
+}
+
 
 
 /* --------------------------------------------------------- */
@@ -54,8 +73,18 @@ background-color: #F5F3FF;
     background-color: #00C950;
 }
 
+
+
+.bg-light-green{
+    background-color: #D0FAE5;
+}
+
+.bg-light-blue{
+    background-color: #DFF2FE;
+}
+
 .bg-light-aqua{
-    background-color: #00B8DB;
+    background-color: var(--light-aqua);
 }
 
 
@@ -80,22 +109,30 @@ background-color: #F5F3FF;
 }
 
 
-
+.bg-transparent{
+    background-color: transparent;
+}
 
 
 
 /* ------------------------------------------------------------------------------------ */
 /*-------------------------------- font colors------------------------------------------- */
 
+.text-betengany{
+    color:var(--betengany)
+}
 
-:root{
-    --text-purple:#8E51FF;
+.text-white{
+    color: white;
 }
 
 .text-dark-gray{
     color: #333333;
 }
 
+.text-light-gray{
+    color: #DDD6FF;
+}
 
 .text-red{
     color: #E7000B;
@@ -103,7 +140,7 @@ background-color: #F5F3FF;
 
 
 .text-purple{
-    color: var(--text-purple);
+    color: var(--purple);
 }
 
 
@@ -129,7 +166,7 @@ background-color: #F5F3FF;
 
 
 .text-gray{
-    color: #777777;
+    color: var(--grey);
 }
 
 
