@@ -3,9 +3,11 @@
 
 :root{
     --purple:#8E51FF;
+    --dark-purple:#6418C3;
+    --light-purple:#A684FF;
     --lighter-purple: #F7F5FF;
     --grey: #777777;
-    --light-purple:#A684FF;
+    
     --betengany: #6B4EA0;
     --light-aqua:#CEFAFE;
     
@@ -141,6 +143,12 @@ background-color: #F5F3FF;
 
 .text-purple{
     color: var(--purple);
+}
+
+
+
+.text-dark-purple{
+    color: var(--dark-purple);
 }
 
 

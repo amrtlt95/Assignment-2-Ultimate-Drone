@@ -49,3 +49,61 @@ a{
 
 /* reviews */
 
+.reviews-summary-body li .rating-group::after{
+    content: "";
+    width: 126px;
+    height: 20px;
+    background-color: #E5E7EB;
+    position: absolute;
+    border-radius: 20px;
+}
+
+
+.reviews-summary-body li .rating-percentage::before{
+    content: "";
+
+    height: 20px;
+    background-color: #F0B100;
+    position: absolute;
+    border-radius: 20px;
+   
+
+}
+
+.rating-3{
+    
+display: block;}
+
+/* left should be 
+
+40px-100% ( da hyw2fha 3nd awl el bar) , w zwd 3lyh -126px bto3 el gray
+*/
+.reviews-summary-body li .rating-5::before{
+    width: calc(126px*0.78);
+    right:calc(126px -50px)
+}
+
+
+
+.reviews-summary-body li .rating-4::before{
+    width: calc(126px*0.15);
+}
+
+
+
+.reviews-summary-body li .rating-3::before{
+    width: calc(126px*0.05);
+}
+
+
+
+.reviews-summary-body li .rating-2::before{
+    width: calc(126px*0.015);
+}
+
+
+
+.reviews-summary-body li .rating-1::before{
+    width: calc(126px*0.005);
+}
+

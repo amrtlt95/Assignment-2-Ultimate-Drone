@@ -17,7 +17,7 @@
 
 <body>
     <div
-        class="nav bg-very-light-grey border-block-light-purple padding-block-16px position-fixed top-0 inset-inline-0">
+        class="nav z-index-max bg-very-light-grey border-block-light-purple padding-block-16px position-fixed top-0 inset-inline-0">
         <div class="container">
             <div class="nav-content display-flex justify-content-space-between">
                 <div class="nav-logo-wrapper display-flex justi align-items-center column-gap-8px">
@@ -284,108 +284,359 @@
     </div>
 
     <div class="reviews padding-block-80px">
-        <div class="reviews-header text-center">
-            <h2 class="font-weight-700 font-size-36px">What Our <span class="text-purple">Customers Say</span></h2>
-            <p class="font-size-20px">Real experiences from professional pilots and creators</p>
-        </div>
-
-        <div class="reviews-body display-flex justify-content-space-between">
-            <div
-                class="reviews-summary position-sticky top-0 align-self-flex-start padding-32px bg-white border-light-grey">
-                <div class="reviews-summary-header ">
-                    <h3 class="text-center font-weight-700 font-size-60px margin-bottom-8px margin-top-0">4.9</h3>
-                    <div class="star-wrapper display-flex justify-content-center">
-                        <img class="width-30px" src="./images/icons/yellow-star-solid-full.png" alt="star icon">
-                        <img class="width-30px" src="./images/icons/yellow-star-solid-full.png" alt="star icon">
-                        <img class="width-30px" src="./images/icons/yellow-star-solid-full.png" alt="star icon">
-                        <img class="width-30px" src="./images/icons/yellow-star-solid-full.png" alt="star icon">
-                        <img class="width-30px" src="./images/icons/yellow-star-solid-full.png" alt="star icon">
-                    </div>
-                    <p class="font-weight-500">Based on 2,847 reviews</p>
-                </div>
-
-                <ul class="reviews-summary-body list-style-none">
-                    <li><span>5★</span>
-                        <span>78%</span>
-                    </li>
-
-                </ul>
-                <div class="reviews-summary-footer">
-                    <div class="reviews-summary-footer-item">
-                        <p>96%</p>
-                        <p>Would recommend</p>
-                    </div>
-
-                    <div class="reviews-summary-footer-item">
-                        <p>4.8</p>
-                        <p>Quality rating</p>
-                    </div>
-                </div>
+        <div class="container">
+            <div class="reviews-header text-center margin-bottom-64px">
+                <h2 class="font-weight-700 font-size-36px">What Our <span class="text-purple">Customers Say</span></h2>
+                <p class="font-size-20px">Real experiences from professional pilots and creators</p>
             </div>
-            <div class="reviews-items">
-                <div class="review-item">
-                    <div class="review-item-header">
-                        <div class="review-item-header-main-info">
-                            <div class="review-item-header-img">
-                                <img src="./images/avatar-6.jpg" alt="customer image">
+
+            <div class="reviews-body display-flex justify-content-space-between">
+                <div class="review-summary-wrapper width-35 padding-inline-end-32px">
+                    <div
+                        class="reviews-summary border-radius-20px position-sticky top-0 align-self-flex-start padding-32px bg-white border-light-grey">
+                        <div class="reviews-summary-header ">
+                            <h3 class="text-center font-weight-700 font-size-60px margin-bottom-8px margin-top-0">4.9
+                            </h3>
+                            <div class="star-wrapper display-flex justify-content-center">
+                                <img class="width-30px" src="./images/icons/yellow-star-solid-full.png" alt="star icon">
+                                <img class="width-30px" src="./images/icons/yellow-star-solid-full.png" alt="star icon">
+                                <img class="width-30px" src="./images/icons/yellow-star-solid-full.png" alt="star icon">
+                                <img class="width-30px" src="./images/icons/yellow-star-solid-full.png" alt="star icon">
+                                <img class="width-30px" src="./images/icons/yellow-star-solid-full.png" alt="star icon">
                             </div>
-                            <h3>Marcus Chen</h3>
-                            <p>Professional Photographer</p>
-                            <div class="star-wrapper">
-                                <img class="width-40px" src="./images/icons/yellow-star-solid-full.png" alt="star icon">
-                                <img class="width-40px" src="./images/icons/yellow-star-solid-full.png" alt="star icon">
-                                <img class="width-40px" src="./images/icons/yellow-star-solid-full.png" alt="star icon">
-                                <img class="width-40px" src="./images/icons/yellow-star-solid-full.png" alt="star icon">
-                                <img class="width-40px" src="./images/icons/yellow-star-solid-full.png" alt="star icon">
-                            </div>
-                            <span>5.0</span>
+                            <p class="font-weight-500 text-center">Based on 2,847 reviews</p>
                         </div>
 
-                        <div class="review-item-header-other-info">
-                            <p>Verified Purchase</p>
-                            <p>3 months ago</p>
-                        </div>
+                        <ul class="reviews-summary-body list-style-none padding-0">
+                            <li class="display-flex justify-content-space-between margin-bottom-16px"><span
+                                    class="rating-group position-relative">5★</span>
+                                <span class="rating-percentage rating-5 position-relative">78%</span>
+                            </li>
 
+
+                            <li class="display-flex justify-content-space-between margin-bottom-16px"><span
+                                    class="rating-group position-relative">4★</span>
+                                <span class="rating-percentage rating-4 position-relative">15%</span>
+                            </li>
+
+
+                            <li class="display-flex justify-content-space-between margin-bottom-16px"><span
+                                    class="rating-group position-relative">3★</span>
+                                <span class="rating-percentage rating-3 position-relative">5%</span>
+                            </li>
+
+
+                            <li class="display-flex justify-content-space-between margin-bottom-16px"><span
+                                    class="rating-group position-relative">2★</span>
+                                <span class="rating-percentage rating-2 position-relative">1.5%</span>
+                            </li>
+
+
+                            <li class="display-flex justify-content-space-between margin-bottom-16px"><span
+                                    class="rating-group position-relative">1★</span>
+                                <span class="rating-percentage rating-1 position-relative">0.5%</span>
+                            </li>
+
+                        </ul>
+                        <div class="reviews-summary-footer">
+                            <div class="reviews-summary-footer-item">
+                                <p>96%</p>
+                                <p>Would recommend</p>
+                            </div>
+
+                            <div class="reviews-summary-footer-item">
+                                <p>4.8</p>
+                                <p>Quality rating</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
-                <div class="reviews-items-footer">
-                    <button>Load More Reviews</button>
+                <div class="reviews-items width-65">
+                    <div class="review-item-wrapper margin-bottom-24px">
+                        <div class="review-item border-light-grey padding-32px border-radius-15px">
+                            <div class="review-item-header display-flex justify-content-space-between">
+                                <div class="review-item-header-main-info display-flex align-items-center">
+                                    <div class="review-item-header-img width-56px height-56px margin-inline-end-12px">
+                                        <img class="border-radius-circle border-purple" src="./images/avatar-6.jpg"
+                                            alt="customer image">
+                                    </div>
+                                    <div class="review-item-header-person-info">
+                                        <h3 class="margin-0">Marcus Chen</h3>
+                                        <p class="margin-0">Professional Photographer</p>
+                                        <div class="star-wrapper display-flex align-items-center">
+                                            <img class="width-20px" src="./images/icons/yellow-star-solid-full.png"
+                                                alt="star icon">
+                                            <img class="width-20px" src="./images/icons/yellow-star-solid-full.png"
+                                                alt="star icon">
+                                            <img class="width-20px" src="./images/icons/yellow-star-solid-full.png"
+                                                alt="star icon">
+                                            <img class="width-20px" src="./images/icons/yellow-star-solid-full.png"
+                                                alt="star icon">
+                                            <img class="width-20px" src="./images/icons/yellow-star-solid-full.png"
+                                                alt="star icon">
+
+                                            <span class="display-block margin-inline-start-8px">5.0</span>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <div class="review-item-header-other-info ">
+                                    <p
+                                        class=" margin-0 font-weight-700 font-size-14px display-block padding-inline-12px padding-block-4px bg-lighter-purple border-radius-20px">
+                                        Verified Purchase</p>
+                                    <p class="width-fit-content margin-left-auto">3 months ago</p>
+                                </div>
+
+                            </div>
+                            <p class="line-height-33px">"The DJI Mavic 4 Pro has revolutionized my aerial photography
+                                work. The 8K video quality
+                                is absolutely stunning, and the 40-minute flight time means I can capture entire shoots
+                                without battery anxiety. Best investment I've made for my business." </p>
+                        </div>
+                    </div>
+
+
+                    <div class="review-item-wrapper margin-bottom-24px">
+                        <div class="review-item border-light-grey padding-32px border-radius-15px">
+                            <div class="review-item-header display-flex justify-content-space-between">
+                                <div class="review-item-header-main-info display-flex align-items-center">
+                                    <div class="review-item-header-img width-56px height-56px margin-inline-end-12px">
+                                        <img class="border-radius-circle border-purple" src="./images/avatar-2.jpg"
+                                            alt="customer image">
+                                    </div>
+                                    <div class="review-item-header-person-info">
+                                        <h3 class="margin-0">Thomas Anderson</h3>
+                                        <p class="margin-0">Real Estate Agent</p>
+                                        <div class="star-wrapper display-flex align-items-center">
+                                            <img class="width-20px" src="./images/icons/yellow-star-solid-full.png"
+                                                alt="star icon">
+                                            <img class="width-20px" src="./images/icons/yellow-star-solid-full.png"
+                                                alt="star icon">
+                                            <img class="width-20px" src="./images/icons/yellow-star-solid-full.png"
+                                                alt="star icon">
+                                            <img class="width-20px" src="./images/icons/yellow-star-solid-full.png"
+                                                alt="star icon">
+                                            <img class="width-20px" src="./images/icons/yellow-star-solid-full.png"
+                                                alt="star icon">
+
+                                            <span class="display-block margin-inline-start-8px">5.0</span>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <div class="review-item-header-other-info ">
+                                    <p
+                                        class=" margin-0 font-weight-700 font-size-14px display-block padding-inline-12px padding-block-4px bg-lighter-purple border-radius-20px">
+                                        Verified Purchase</p>
+                                    <p class="width-fit-content margin-left-auto">2 months ago</p>
+                                </div>
+
+                            </div>
+                            <p class="line-height-33px">"As a real estate professional, the DJI Mavic 4 Pro gives me the
+                                edge I need. The automated flight modes make it incredibly easy to capture perfect
+                                property shots every time. My clients are always impressed with the footage quality."
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div class="review-item-wrapper margin-bottom-24px">
+                        <div class="review-item border-light-grey padding-32px border-radius-15px">
+                            <div class="review-item-header display-flex justify-content-space-between">
+                                <div class="review-item-header-main-info display-flex align-items-center">
+                                    <div class="review-item-header-img width-56px height-56px margin-inline-end-12px">
+                                        <img class="border-radius-circle border-purple" src="./images/avatar-3.jpg"
+                                            alt="customer image">
+                                    </div>
+                                    <div class="review-item-header-person-info">
+                                        <h3 class="margin-0">David Rodriguez</h3>
+                                        <p class="margin-0">Filmmaker</p>
+                                        <div class="star-wrapper display-flex align-items-center">
+                                            <img class="width-20px" src="./images/icons/yellow-star-solid-full.png"
+                                                alt="star icon">
+                                            <img class="width-20px" src="./images/icons/yellow-star-solid-full.png"
+                                                alt="star icon">
+                                            <img class="width-20px" src="./images/icons/yellow-star-solid-full.png"
+                                                alt="star icon">
+                                            <img class="width-20px" src="./images/icons/yellow-star-solid-full.png"
+                                                alt="star icon">
+                                            <img class="width-20px" src="./images/icons/yellow-star-solid-full.png"
+                                                alt="star icon">
+
+                                            <span class="display-block margin-inline-start-8px">5.0</span>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <div class="review-item-header-other-info ">
+                                    <p
+                                        class=" margin-0 font-weight-700 font-size-14px display-block padding-inline-12px padding-block-4px bg-lighter-purple border-radius-20px">
+                                        Verified Purchase</p>
+                                    <p class="width-fit-content margin-left-auto">1 months ago</p>
+                                </div>
+
+                            </div>
+                            <p class="line-height-33px">"The obstacle avoidance system is a game-changer. I can focus
+                                entirely on getting the perfect shot without worrying about crashes. The gimbal
+                                stabilization is incredibly smooth - my footage looks like it was shot with a
+                                professional camera crew." </p>
+                        </div>
+                    </div>
+
+
+
+                    <div class="review-item-wrapper margin-bottom-56px">
+                        <div class="review-item border-light-grey padding-32px border-radius-15px">
+                            <div class="review-item-header display-flex justify-content-space-between">
+                                <div class="review-item-header-main-info display-flex align-items-center">
+                                    <div class="review-item-header-img width-56px height-56px margin-inline-end-12px">
+                                        <img class="border-radius-circle border-purple" src="./images/avatar-4.jpg"
+                                            alt="customer image">
+                                    </div>
+                                    <div class="review-item-header-person-info">
+                                        <h3 class="margin-0">Kyle Johnson</h3>
+                                        <p class="margin-0">Content Creator</p>
+                                        <div class="star-wrapper display-flex align-items-center">
+                                            <img class="width-20px" src="./images/icons/yellow-star-solid-full.png"
+                                                alt="star icon">
+                                            <img class="width-20px" src="./images/icons/yellow-star-solid-full.png"
+                                                alt="star icon">
+                                            <img class="width-20px" src="./images/icons/yellow-star-solid-full.png"
+                                                alt="star icon">
+                                            <img class="width-20px" src="./images/icons/yellow-star-solid-full.png"
+                                                alt="star icon">
+                                            <img class="width-20px" src="./images/icons/yellow-star-solid-full.png"
+                                                alt="star icon">
+
+                                            <span class="display-block margin-inline-start-8px">5.0</span>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <div class="review-item-header-other-info ">
+                                    <p
+                                        class=" margin-0 font-weight-700 font-size-14px display-block padding-inline-12px padding-block-4px bg-lighter-purple border-radius-20px">
+                                        Verified Purchase</p>
+                                    <p class="width-fit-content margin-left-auto">2 weeks ago</p>
+                                </div>
+
+                            </div>
+                            <p class="line-height-33px">"The mobile app is incredibly intuitive. Even as a beginner, I
+                                was able to capture professional-looking footage within hours. The automated modes are
+                                perfect for social media content. My followers can't believe the quality!"</p>
+                        </div>
+                    </div>
+                    <div class="reviews-items-footer">
+                        <button
+                            class="display-block margin-auto cursor-pointer text-white font-weight-700 font-size-18px padding-inline-32px padding-block-16px  bg-purple border-radius-30px">Load
+                            More Reviews</button>
+                    </div>
                 </div>
             </div>
         </div>
     </div>
 
-    <div class="related-products">
-        <div class="related-products-header">
-            <h2>Complete Your Setup</h2>
-            <p>Essential accessories and complementary products</p>
+    <div class="related-products padding-block-80px bg-lighter-purple">
+    <div class="container">
+            <div class="related-products-header text-center">
+            <h2 class="font-weight-700 font-size-36px margin-bottom-16px margin-0">Complete Your <span class="text-purple">Setup</span></h2>
+            <p class="font-size-20px">Essential accessories and complementary products</p>
         </div>
-        <div class="related-products-body">
-            <div class="related-products-items">
-                <div class="related-products-item-wrapper">
-                    <div class="related-products-item">
+        <div class="related-products-body margin-bottom-48px">
+            <div class="related-products-items display-flex">
+                <div class="related-products-item-wrapper width-25 padding-inline-end-25px">
+                    <div class="related-products-item bg-white border-light-grey border-radius-20px padding-24px">
                         <div class="related-products-item-img">
-                            <img src="./images/related-products-1.png" alt="pro controller">
+                            <img class="border-radius-20px" src="./images/related-products-1.png" alt="pro controller">
                         </div>
                         <div class="related-products-item-body">
                             <h3>Pro Controller</h3>
                             <p> Enhanced remote with 7" HD display and extended battery life </p>
-                            <span>$599</span>
-                            <button>Add to Cart</button>
+                           <div class="related-products-item-footer display-flex justify-content-space-between align-items-center">
+                             <span class="font-weight-700 font-size-24px">$599</span>
+                            <button class=" cursor-pointer text-white  padding-inline-16px padding-block-8px  bg-purple border-radius-30px">Add to Cart</button>
+                           </div>
                         </div>
                     </div>
                 </div>
+
+
+
+                  <div class="related-products-item-wrapper width-25 padding-inline-end-25px">
+                    <div class="related-products-item bg-white border-light-grey border-radius-20px padding-24px">
+                        <div class="related-products-item-img">
+                            <img class="border-radius-20px" src="./images/related-products-2.png" alt="pro controller">
+                        </div>
+                        <div class="related-products-item-body">
+                            <h3>Travel Case</h3>
+                            <p> Waterproof aluminum case with custom foam inserts for safe </p>
+                           <div class="related-products-item-footer display-flex justify-content-space-between align-items-center">
+                             <span class="font-weight-700 font-size-24px">$299</span>
+                            <button class=" cursor-pointer text-white  padding-inline-16px padding-block-8px  bg-purple border-radius-30px">Add to Cart</button>
+                           </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+                <div class="related-products-item-wrapper width-25 padding-inline-end-25px">
+                    <div class="related-products-item bg-white border-light-grey border-radius-20px padding-24px">
+                        <div class="related-products-item-img">
+                            <img class="border-radius-20px" src="./images/related-products-3.png" alt="pro controller">
+                        </div>
+                        <div class="related-products-item-body">
+                            <h3>Battery Kit</h3>
+                            <p> 3 additional batteries with charging hub for extended flights </p>
+                           <div class="related-products-item-footer display-flex justify-content-space-between align-items-center">
+                             <span class="font-weight-700 font-size-24px">$449</span>
+                            <button class=" cursor-pointer text-white  padding-inline-16px padding-block-8px  bg-purple border-radius-30px">Add to Cart</button>
+                           </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                 <div class="related-products-item-wrapper width-25">
+                    <div class="related-products-item bg-white border-light-grey border-radius-20px padding-24px">
+                        <div class="related-products-item-img">
+                            <img class="border-radius-20px" src="./images/related-products-4.png" alt="pro controller">
+                        </div>
+                        <div class="related-products-item-body">
+                            <h3>Safety Kit</h3>
+                            <p> Propeller guards and landing gear for enhanced safety and stability </p>
+                           <div class="related-products-item-footer display-flex justify-content-space-between align-items-center">
+                             <span class="font-weight-700 font-size-24px">$129</span>
+                            <button class=" cursor-pointer text-white  padding-inline-16px padding-block-8px  bg-purple border-radius-30px">Add to Cart</button>
+                           </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
             </div>
         </div>
 
         <div class="related-products-footer">
-            <button>View All Accessories</button>
+            <button class="border-purple display-block margin-auto cursor-pointer text-purple font-weight-700 font-size-18px padding-inline-32px padding-block-16px  bg-transparent border-radius-30px">View All Accessories</button>
         </div>
+    </div>
 
     </div>
 
-    <div class="footer">
-        <div class="footer-body">
+    <div class="footer bg-dark-navy">
+
+       <div class="container">
+         <div class="footer-body">
             <div class="footer-about-us">
                 <div class="logo-wrapper">
                     <div class="nav-logo-img">
@@ -461,6 +712,7 @@
 
             </div>
         </div>
+       </div>
     </div>
 </body>
 

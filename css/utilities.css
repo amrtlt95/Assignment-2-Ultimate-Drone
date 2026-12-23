@@ -1,15 +1,18 @@
-u/*---------------------------display---------------------------*/
+/*---------------------------display---------------------------*/
 .display-block {
     display: block;
 }
 
-.display-block {
+.display-inline-block {
     display: inline-block;
 }
 
 /* -------------flex-----------*/
 .display-flex {
     display: flex;
+}
+.flex-direction-column{
+    flex-direction: column;
 }
 
 .flex-wrap{
@@ -52,6 +55,14 @@ u/*---------------------------display---------------------------*/
 }
 
 
+.align-self-flex-end{
+    align-self: flex-end;
+}
+
+
+.row-gap-10px {
+    row-gap: 10px;
+}
 
 .row-gap-30px {
     row-gap: 30px;
@@ -142,6 +153,10 @@ u/*---------------------------display---------------------------*/
     width: 40px;
 }
 
+.width-56px{
+    width: 56px;
+}
+
 .width-half {
     width: 50%;
 }
@@ -158,12 +173,39 @@ u/*---------------------------display---------------------------*/
     width: 100%;
 }
 
+.width-35{
+    width: 35%;
+}
+
+.width-65{
+    width: 65%;
+}
+
+.width-25{
+    width: 25%;
+}
+
+
+
+
 
 .width-fit-content{
     width: fit-content;
 }
+
+
+/* -------------------------------------- */
+/* height */
+
+
+.height-56px{
+    height: 56px;
+}
 /*-------------------------------------------------------------------------------*/
 /* padding */
+.padding-0{
+    padding: 0;
+}
 .padding-5px {
     padding: 5px;
 }
@@ -177,6 +219,12 @@ u/*---------------------------display---------------------------*/
 .padding-20px {
     padding: 20px;
 }
+
+
+.padding-24px {
+    padding: 24px;
+}
+
 
 .padding-32px {
     padding: 32px;
@@ -192,6 +240,12 @@ u/*---------------------------display---------------------------*/
     padding-inline: 12px;
 }
 
+
+.padding-inline-16px {
+    padding-inline: 16px;
+}
+
+
 .padding-inline-24px {
     padding-inline: 24px;
 }
@@ -199,6 +253,19 @@ u/*---------------------------display---------------------------*/
 .padding-inline-32px {
     padding-inline: 32px;
 }
+
+
+.padding-inline-start-32px {
+    padding-inline-start: 32px;
+}
+
+
+
+.padding-inline-end-32px {
+    padding-inline-end: 32px;
+}
+
+
 
 
 
@@ -221,6 +288,11 @@ u/*---------------------------display---------------------------*/
     padding-block: 4px;
 }
 
+
+
+.padding-block-8px {
+    padding-block: 8px;
+}
 
 
 .padding-block-16px {
@@ -262,6 +334,11 @@ u/*---------------------------display---------------------------*/
     border-radius: 10px;
 }
 
+.border-radius-15px {
+    border-radius: 15px;
+}
+
+
 .border-radius-20px {
     border-radius: 20px;
 }
@@ -269,6 +346,11 @@ u/*---------------------------display---------------------------*/
 .border-radius-30px {
     border-radius: 30px;
 }
+
+.border-radius-circle {
+    border-radius: 50%;
+}
+
 
 
 
@@ -292,6 +374,11 @@ u/*---------------------------display---------------------------*/
     border: 1px solid var(--grey)
 }
 
+
+.border-purple {
+    border: 1px solid var(--purple)
+}
+
 .border-bottom-light-grey {
     border-bottom: 1px solid var(--grey)
 }
@@ -299,8 +386,15 @@ u/*---------------------------display---------------------------*/
 
 /*-----------------  */
 /* margin */
+.margin-0{
+    margin: 0;
+}
 .margin-auto{
     margin: auto;
+}
+
+.margin-left-auto{
+    margin-left: auto;
 }
 
 
@@ -331,6 +425,16 @@ u/*---------------------------display---------------------------*/
 }
 
 
+.margin-bottom-16px{
+    margin-bottom: 16px;
+}
+
+.margin-bottom-24px{
+    margin-bottom: 24px;
+}
+
+
+
 .margin-bottom-32px{
     margin-bottom: 32px;
 }
@@ -341,6 +445,12 @@ u/*---------------------------display---------------------------*/
 }
 
 
+.margin-bottom-56px{
+    margin-bottom: 56px;
+}
+
+
+
 .margin-bottom-64px{
     margin-bottom: 64px;
 }
@@ -348,6 +458,12 @@ u/*---------------------------display---------------------------*/
 .margin-inline-end-12px{
     margin-inline-end: 12px;
 }
+
+
+.margin-inline-start-8px{
+    margin-inline-start: 8px;
+}
+
 
 /* --------------------------------- */
 /* text */
@@ -365,4 +481,12 @@ u/*---------------------------display---------------------------*/
 /* cursor */
 .cursor-pointer{
     cursor: pointer;
+}
+
+
+/* -------------------- */
+/* zindex */
+
+.z-index-max{
+    z-index: 2147483647;
 }
