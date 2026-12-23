@@ -10,6 +10,11 @@
     
     --betengany: #6B4EA0;
     --light-aqua:#CEFAFE;
+
+
+    --darker-navy: #101828;
+    --dark-navy: oklch(27.8% .033 256.848);
+    
     
 }
 
@@ -100,14 +105,14 @@ background-color: #F5F3FF;
 
 /* footer */
 .bg-darker-navy{
-    background-color: #101828;
+    background-color: var(--darker-navy)
 }
 
 
 
 
 .bg-dark-navy{
-    background-color: oklch(27.8% .033 256.848);
+    background-color: var(--dark-navy)
 }
 
 

@@ -304,10 +304,33 @@
 }
 
 
+.padding-block-start-32px {
+    padding-block-start: 32px;
+}
+
+
+.padding-block-start-64px {
+    padding-block-start: 64px;
+}
+
 
 
 .padding-block-start-176px {
     padding-block-start: 176px;
+}
+
+
+
+
+
+.padding-block-end-32px {
+    padding-block-end: 32px;
+}
+
+
+
+.padding-block-end-48px {
+    padding-block-end: 48px;
 }
 
 
@@ -455,8 +478,18 @@
     margin-bottom: 64px;
 }
 
+
+
+.margin-inline-end-8px{
+    margin-inline-end: 8px;
+}
+
+
 .margin-inline-end-12px{
     margin-inline-end: 12px;
+}
+.margin-inline-end-24px{
+    margin-inline-end: 24px;
 }
 
 
