@@ -80,6 +80,12 @@
 
 /* ------------------------------------------ */
 /* line-height */
+
+.line-height-26px{
+    line-height: 26px;
+}
+
+
 .line-height-33px{
     line-height: 33px;
 }

@@ -7,13 +7,17 @@
     --light-purple:#A684FF;
     --lighter-purple: #F7F5FF;
     --grey: #777777;
-    
+    --light-grey:#E5E7EB;
     --betengany: #6B4EA0;
     --light-aqua:#CEFAFE;
 
 
     --darker-navy: #101828;
     --dark-navy: oklch(27.8% .033 256.848);
+
+    --dark-sky-blue:#1877F2 ;
+    --normal-sky-blue:#1DA1F2;
+    --light-brown:#E4405F;
     
     
 }
@@ -47,7 +51,9 @@
 background-color: #F5F3FF;
 }
 
-
+.bg-light-grey{
+    background-color: var(--light-grey);
+}
 
 /* --------------------------------------------------------- */
 /* hero */

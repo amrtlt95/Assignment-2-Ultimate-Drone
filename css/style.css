@@ -1,55 +1,63 @@
 /* globals */
 
 
-*{
+* {
     box-sizing: border-box;
 }
 
 
 
 
-body{
+body {
 
     font-family: sans-serif;
     margin: 0;
 }
 
 
-img{
+img {
     display: block;
     width: 100%;
 }
 
-a{
+a {
     text-decoration: none;
 }
 
 
-.container{
+.container {
     max-width: 96%;
     margin: auto;
 }
 
+
 /* ----------------------------- */
 /* nav */
-.nav-links li a:hover{
+
+
+.nav-links li a:hover {
 
     color: var(--purple);
-    &::after{
+
+
+
+
+    &::after {
+
         content: "";
         background-color: var(--purple);
         height: 1px;
         position: absolute;
-        bottom:0;
-        inset-inline:0;
+        bottom: 0;
+        inset-inline: 0;
     }
 }
 
 /* --------------------- */
 
 /* reviews */
-
-.reviews-summary-body li .rating-group::after{
+/* 
+.reviews-summary-body li .rating-group::after {
     content: "";
     width: 126px;
     height: 20px;
@@ -59,51 +67,92 @@ a{
 }
 
 
-.reviews-summary-body li .rating-percentage::before{
+.reviews-summary-body li .rating-percentage::before {
     content: "";
 
     height: 20px;
     background-color: #F0B100;
     position: absolute;
     border-radius: 20px;
-   
+
 
 }
 
-.rating-3{
-    
-display: block;}
+.rating-3 {
+
+    display: block;
+} */
 
 /* left should be 
 
 40px-100% ( da hyw2fha 3nd awl el bar) , w zwd 3lyh -126px bto3 el gray
 */
-.reviews-summary-body li .rating-5::before{
+
+/* 
+.reviews-summary-body li .rating-5::before {
     width: calc(126px*0.78);
-    right:calc(126px -50px)
+    right: calc(126px -50px)
 }
 
 
 
-.reviews-summary-body li .rating-4::before{
+.reviews-summary-body li .rating-4::before {
     width: calc(126px*0.15);
 }
 
 
 
-.reviews-summary-body li .rating-3::before{
+.reviews-summary-body li .rating-3::before {
     width: calc(126px*0.05);
 }
 
 
 
-.reviews-summary-body li .rating-2::before{
+.reviews-summary-body li .rating-2::before {
     width: calc(126px*0.015);
 }
 
 
 
-.reviews-summary-body li .rating-1::before{
+.reviews-summary-body li .rating-1::before {
     width: calc(126px*0.005);
+} */
+
+
+.reviews-items-footer button:hover {
+    background-color: white;
+    color: var(--purple);
+    border: 1px solid var(--purple);
 }
+
+
+.related-products-footer button:hover {
+    background-color: var(--purple);
+    color: white;
+}
+
+/* ------------------------------------ */
+/* footer */
+.footer .footer-about-us li {
+    &:first-child:hover {
+        background-color: var(--dark-sky-blue);
+    }
+    &:nth-child(2):hover{
+        background-color: var(--normal-sky-blue);
+    }
+    &:nth-child(3):hover{
+        background-color: var(--light-brown);
+    }
+    &:last-child:hover{
+        background-color: red;
+    }
+}
+
+
+.footer-body div:not(:first-child){
+& a:hover{
+    color: white;
+}
+}
+
 
