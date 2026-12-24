@@ -56,68 +56,108 @@ a {
 /* --------------------- */
 
 /* reviews */
-/* 
-.reviews-summary-body li .rating-group::after {
-    content: "";
-    width: 126px;
-    height: 20px;
-    background-color: #E5E7EB;
-    position: absolute;
-    border-radius: 20px;
+
+
+
+
+/* review bards  li collection*/
+li:has(.empty-rating-bar) {
+    position: relative;
+
+
+    &::before {
+
+        position: absolute;
+    }
+
+    &::after {
+
+        position: absolute;
+        right: -10px;
+        top: 0;
+    }
+
+    &:first-child {
+
+        &::before {
+            content: "5★";
+
+        }
+
+        &::after {
+            content: "78%";
+        }
+
+
+    }
+
+    &:nth-child(2) {
+
+        &::before {
+            content: "4★";
+
+        }
+
+        &::after {
+            content: "15%";
+        }
+
+
+    }
+
+    &:nth-child(3) {
+
+        &::before {
+            content: "3★";
+
+        }
+
+        &::after {
+            content: "5%";
+            right: -1px;
+        }
+
+
+    }
+
+    &:nth-child(4) {
+
+        &::before {
+            content: "2★";
+
+        }
+
+        &::after {
+            content: "1.5%";
+            right: -15px;
+        }
+
+
+    }
+
+    &:last-child {
+
+        &::before {
+            content: "1★";
+
+        }
+
+        &::after {
+            content: "0.5%";
+            right: -15px;
+
+        }
+
+
+    }
 }
 
+.empty-rating-bar {
+    &:first-child::before {
+        /* filled-bar border-radius-20px height-18px bg-orange position-absolute width-78 */
 
-.reviews-summary-body li .rating-percentage::before {
-    content: "";
-
-    height: 20px;
-    background-color: #F0B100;
-    position: absolute;
-    border-radius: 20px;
-
-
+    }
 }
-
-.rating-3 {
-
-    display: block;
-} */
-
-/* left should be 
-
-40px-100% ( da hyw2fha 3nd awl el bar) , w zwd 3lyh -126px bto3 el gray
-*/
-
-/* 
-.reviews-summary-body li .rating-5::before {
-    width: calc(126px*0.78);
-    right: calc(126px -50px)
-}
-
-
-
-.reviews-summary-body li .rating-4::before {
-    width: calc(126px*0.15);
-}
-
-
-
-.reviews-summary-body li .rating-3::before {
-    width: calc(126px*0.05);
-}
-
-
-
-.reviews-summary-body li .rating-2::before {
-    width: calc(126px*0.015);
-}
-
-
-
-.reviews-summary-body li .rating-1::before {
-    width: calc(126px*0.005);
-} */
-
 
 .reviews-items-footer button:hover {
     background-color: white;
@@ -137,22 +177,23 @@ a {
     &:first-child:hover {
         background-color: var(--dark-sky-blue);
     }
-    &:nth-child(2):hover{
+
+    &:nth-child(2):hover {
         background-color: var(--normal-sky-blue);
     }
-    &:nth-child(3):hover{
+
+    &:nth-child(3):hover {
         background-color: var(--light-brown);
     }
-    &:last-child:hover{
+
+    &:last-child:hover {
         background-color: red;
     }
 }
 
 
-.footer-body div:not(:first-child){
-& a:hover{
-    color: white;
+.footer-body div:not(:first-child) {
+    & a:hover {
+        color: white;
+    }
 }
-}
-
-
