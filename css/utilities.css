@@ -7,10 +7,16 @@
     display: inline-block;
 }
 
-/* -------------flex-----------*/
 .display-flex {
     display: flex;
 }
+
+.display-none {
+    display: none;
+}
+
+/* -------------flex-----------*/
+
 
 .flex-direction-column {
     flex-direction: column;
@@ -61,6 +67,9 @@
 }
 
 
+.flex-shrink-0{
+    flex-shrink: 0;
+}
 .row-gap-10px {
     row-gap: 10px;
 }
@@ -634,6 +643,6 @@
 
 /* ------------------------ */
 /* transform */
-.transform-scale-90{
+.transform-scale-90 {
     transform: scale(0.9);
 }
