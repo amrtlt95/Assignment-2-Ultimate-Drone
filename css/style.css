@@ -26,7 +26,7 @@ a {
 
 
 .container {
-    max-width: 96%;
+    max-width: 95%;
     margin: auto;
 }
 
@@ -92,7 +92,7 @@ a {
 
 /* hero */
 .hero-body button:hover {
-    transform: scale(1.05, 1.1);
+    transform: scale(1);
 }
 
 /* ----------------------- */
@@ -242,8 +242,8 @@ li:has(.empty-rating-bar) {
         &::after {
 
             position: absolute;
-            top: 10%;
-            left: 10%;
+            top: 15px;
+            left: 30px;
             color: white;
             padding-inline: 12px;
             padding-block: 4px;
