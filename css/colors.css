@@ -1,48 +1,52 @@
 /* main colors */
 
 
-:root{
-    --purple:#8E51FF;
-    --dark-purple:#6418C3;
-    --light-purple:#A684FF;
+:root {
+    --purple: #8E51FF;
+    --dark-purple: #6418C3;
+    --light-purple: #A684FF;
     --lighter-purple: #F7F5FF;
     --grey: #777777;
-    --light-grey:#E5E7EB;
+    --light-grey: #E5E7EB;
     --betengany: #6B4EA0;
-    --light-aqua:#CEFAFE;
+    --light-aqua: #CEFAFE;
 
 
     --darker-navy: #101828;
     --dark-navy: oklch(27.8% .033 256.848);
 
-    --dark-sky-blue:#1877F2 ;
-    --normal-sky-blue:#1DA1F2;
-    --light-brown:#E4405F;
+    --dark-sky-blue: #1877F2;
+    --normal-sky-blue: #1DA1F2;
+    --light-brown: #E4405F;
 
 
-    --orange:#FF6900;
-    
-    
+    --orange: #FF6900;
+
+    --aqua: #00BBA7;
+    --semi-light-aqua: #0092B8;
+    --green: #00C950;
+
 }
 
-.bg-white{
+.bg-white {
     background-color: white;
 }
-.bg-purple{
+
+.bg-purple {
     background-color: var(--purple);
 }
 
-.bg-lighter-purple{
+.bg-lighter-purple {
     background-color: var(--lighter-purple);
 }
 
 
-.bg-light-purple{
+.bg-light-purple {
     background-color: var(--light-purple);
 }
 
 
-.bg-dark-purple{
+.bg-dark-purple {
     background-color: #7F22FE;
 }
 
@@ -50,29 +54,29 @@
 /* --------------------------------------------------------- */
 /* nav */
 
-.bg-very-light-grey{
-background-color: #F5F3FF;
+.bg-very-light-grey {
+    background-color: #F5F3FF;
 }
 
-.bg-light-grey{
+.bg-light-grey {
     background-color: var(--light-grey);
 }
 
 /* --------------------------------------------------------- */
 /* hero */
-.bg-light-red{
+.bg-light-red {
     background-color: #FFE2E2;
 }
+
 /* --------------------------------------------------------- */
 /* reviews */
 
-.bg-yellow{
+.bg-yellow {
     background-color: #F0B100;
 }
 
-.bg-light-yellow{
-    background-color: #FFEDD4
-;
+.bg-light-yellow {
+    background-color: #FFEDD4;
 }
 
 
@@ -81,30 +85,30 @@ background-color: #F5F3FF;
 
 /* other products */
 
-.bg-aqua{
-    background-color: #00BBA7;
+.bg-aqua {
+    background-color: var(--aqua);
 }
 
-.bg-green{
-    background-color: #00C950;
+.bg-green {
+    background-color: var(--green);
 }
 
 
 
-.bg-light-green{
+.bg-light-green {
     background-color: #D0FAE5;
 }
 
-.bg-light-blue{
+.bg-light-blue {
     background-color: #DFF2FE;
 }
 
-.bg-light-aqua{
+.bg-light-aqua {
     background-color: var(--light-aqua);
 }
 
 
-.bg-orange{
+.bg-orange {
     background-color: var(--orange);
 }
 
@@ -113,19 +117,19 @@ background-color: #F5F3FF;
 
 
 /* footer */
-.bg-darker-navy{
+.bg-darker-navy {
     background-color: var(--darker-navy)
 }
 
 
 
 
-.bg-dark-navy{
+.bg-dark-navy {
     background-color: var(--dark-navy)
 }
 
 
-.bg-transparent{
+.bg-transparent {
     background-color: transparent;
 }
 
@@ -134,68 +138,64 @@ background-color: #F5F3FF;
 /* ------------------------------------------------------------------------------------ */
 /*-------------------------------- font colors------------------------------------------- */
 
-.text-betengany{
-    color:var(--betengany)
+.text-betengany {
+    color: var(--betengany)
 }
 
-.text-white{
+.text-white {
     color: white;
 }
 
-.text-dark-gray{
+.text-dark-gray {
     color: #333333;
 }
 
-.text-light-gray{
+.text-light-gray {
     color: #DDD6FF;
 }
 
-.text-red{
+.text-red {
     color: #E7000B;
 }
 
 
-.text-purple{
+.text-purple {
     color: var(--purple);
 }
 
 
 
-.text-dark-purple{
+.text-dark-purple {
     color: var(--dark-purple);
 }
 
 
-.text-dark-purple{
+.text-dark-purple {
     color: #6B4EA0;
 }
 
 
-.text-aqua{
-    color: #0092B8;
+.text-semi-light-aqua {
+    color: var(--semi-light-aqua);
 }
 
 
-.text-green{
+.text-green {
     color: #009966;
 }
 
 
 
-.text-orange{
+.text-orange {
     color: #F54900;
 }
 
 
-.text-gray{
+.text-gray {
     color: var(--grey);
 }
 
 
-.text-black{
+.text-black {
     color: black;
 }
-
-
-
-

@@ -35,32 +35,98 @@ a {
 /* nav */
 
 
-.nav-links li a:hover {
+/* ensure the transition happens on nav link and its underline */
+.nav-links li a,
+.nav-links li a::after {
+    transition: 500ms all;
+}
 
-    color: var(--purple);
+
+
+.nav-links li {
+
+    &:first-child {
+        a {
+
+            /* making sure the first link always has the underline */
+            &::after {
+                width: 100%;
+            }
+        }
+    }
+
+    a {
+
+        /* other links has a 0 width underline */
+        &::after {
+
+            content: "";
+            background-color: var(--purple);
+            height: 1px;
+            position: absolute;
+            bottom: 0;
+            inset-inline: 0;
+            width: 0;
+
+        }
+
+        &:hover {
+            /* on hover , change link text color to purple */
+            color: var(--purple);
+
+            /* on hover , make the underline width to 100% */
+            &::after {
+                width: 100%;
+            }
 
 
 
 
-    &::after {
 
-        content: "";
-        background-color: var(--purple);
-        height: 1px;
-        position: absolute;
-        bottom: 0;
-        inset-inline: 0;
+
+        }
     }
 }
 
 /* --------------------- */
 
+/* hero */
+.hero-body button:hover {
+    transform: scale(1.05, 1.1);
+}
+
+/* ----------------------- */
+
+/* key features */
+
+
+.key-features-item-wrapper:hover {
+    transform: translateY(-10px);
+}
+
+
+.key-features-footer-content a::after {
+    background-color: transparent;
+    border-radius: 30px;
+    transition: 500ms;
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
+.key-features-footer-content a:hover:after {
+
+    background-color: rgba(0, 0, 0, 0.15);
+
+}
+
+/* ----------------------- */
 /* reviews */
 
 
 
 
-/* review bards  li collection*/
+/* review bars  li collection*/
 li:has(.empty-rating-bar) {
     position: relative;
 
@@ -152,12 +218,6 @@ li:has(.empty-rating-bar) {
     }
 }
 
-.empty-rating-bar {
-    &:first-child::before {
-        /* filled-bar border-radius-20px height-18px bg-orange position-absolute width-78 */
-
-    }
-}
 
 .reviews-items-footer button:hover {
     background-color: white;
@@ -166,12 +226,76 @@ li:has(.empty-rating-bar) {
 }
 
 
+/* ----------------------------------- */
+
+/* related products */
+
+.related-products-item-wrapper {
+
+    .related-products-item-img {
+      
+
+        &:hover {
+            transform:scale(1);
+        }
+
+        &::after {
+
+            position: absolute;
+            top: 10%;
+            left: 10%;
+            color: white;
+            padding-inline: 12px;
+            padding-block: 4px;
+            border-radius: 20px;
+            font-weight: 500;
+            font-size: 14px;
+
+        }
+
+    }
+
+    &:first-child .related-products-item-img::after {
+        content: "Accessory";
+        background-color: var(--aqua);
+
+    }
+
+
+
+    &:nth-child(2) .related-products-item-img::after {
+        content: "Essential";
+        background-color: var(--green);
+
+    }
+
+    &:nth-child(3) .related-products-item-img::after {
+        content: "Power";
+        background-color: var(--semi-light-aqua);
+
+    }
+
+    &:last-child .related-products-item-img::after {
+        content: "Safety";
+        background-color: var(--orange);
+
+    }
+
+
+
+
+
+}
+
+
+
 .related-products-footer button:hover {
     background-color: var(--purple);
     color: white;
 }
 
 /* ------------------------------------ */
+
 /* footer */
 .footer .footer-about-us li {
     &:first-child:hover {
