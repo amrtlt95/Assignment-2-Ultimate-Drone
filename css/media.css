@@ -89,12 +89,7 @@
 }
 
 
-@media (min-width:1227px){
-    .hero-item-wrapper:first-child{
-        flex-grow: 0;
-      
-    }
-}
+
 
 
 
